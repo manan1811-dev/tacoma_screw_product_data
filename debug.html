@@ -1,0 +1,1055 @@
+
+
+
+
+
+    <script>
+        $("body").attr("data-contentKey", "2783");
+        $("meta[name=keywords]").attr("content", "PLY NYLON STRAP STRENFLEX, 532411, STREN-FLEX EE2-902 TWIST, EET-2-902-04 LIFTEX PRO-EDGE");
+        $("meta[name=description]").attr("content", "2\" x 4\u0027 Eye and Eye Polyester Sling — 2-Ply");
+        $("link[rel=canonical]").attr("href", "https://www.tacomascrew.com/Product/532-411");
+        var structuredPageData = '';
+        var jsonLdScript = document.querySelector('script[type="application/ld+json"]');
+        if (jsonLdScript) {
+            jsonLdScript.innerHTML = structuredPageData || "";
+        } else if (structuredPageData) {
+            jsonLdScript = document.createElement("script");
+            jsonLdScript.setAttribute("type", "application/ld+json");
+            jsonLdScript.innerHTML = structuredPageData;
+            document.head.appendChild(jsonLdScript);
+        }
+    </script>
+
+<script>
+
+
+    document.title = "Tacoma Screw Products | 2\" x 4\u0027 Eye and Eye Polyester Sling — 2-Ply".replace(/\s/g, "\u00A0");
+
+    document.getElementById("ogTitle").setAttribute("content", "Tacoma Screw Products | 2\" x 4\u0027 Eye and Eye Polyester Sling — 2-Ply");
+
+    if ("https://res.cloudinary.com/tacoma-screw-products/image/upload/f_auto,t_product-small/Images/532-411_prt.jpg" === "") {
+        document.getElementById("ogImage").setAttribute("content", "");
+    } else if (true) {
+        document.getElementById("ogImage").setAttribute("content", "https://res.cloudinary.com/tacoma-screw-products/image/upload/f_auto,t_product-small/Images/532-411_prt.jpg");
+    } else {
+        document.getElementById("ogImage").setAttribute("content", window.location.protocol.toLowerCase() + "//" + window.location.host.toLowerCase() + "https://res.cloudinary.com/tacoma-screw-products/image/upload/f_auto,t_product-small/Images/532-411_prt.jpg");
+    }
+
+    if ("" === "") {
+        document.getElementById("ogUrl").setAttribute("content", "https://www.tacomascrew.com/Product/532-411");
+    } else if (false) {
+        document.getElementById("ogUrl").setAttribute("content", "");
+    } else {
+        document.getElementById("ogUrl").setAttribute("content", window.location.protocol.toLowerCase() + "//" + window.location.host.toLowerCase() + "");
+    }
+</script>
+
+<span id="tst_page_ProductDetailPage"></span>
+
+<style></style>
+<div class="cms-currentPage">
+    
+
+
+<div class="main-row product-detail ">
+    
+
+
+    
+
+
+        <div ng-controller="ProductDetailController as vm" ng-cloak class="x:row x:mb-xl position-relative"
+     role="main"
+     part-number-update-success-Message="Customer Product Part Number Updated Successfully"
+     part-number-update-failed-Message="Customer Product Part Number Update Faild">
+
+    <div class="breadcrumb-actions-wrapper">
+        <div class="left">
+            <isc-catalog-breadcrumb ng-show="vm.product" breadcrumbs="vm.breadCrumbs"></isc-catalog-breadcrumb>
+        </div>
+        <div class="top-actions right hide-for-print sm:ml-sm" role="banner">
+            <a id="tst_productDetail_print"
+               href="javascript:void(0);"
+               class="secondary link-icon-hover"
+               onclick="window.print()"
+               ng-show="vm.product"
+               target="_blank"
+               aria-label="Print">
+                <i class="icon-Print"></i>
+                <span>Print</span>
+            </a>
+            <a id="tst_productDetail_share"
+               href="javascript:void(0);"
+               class="secondary btn-print link-icon-hover x:ml-md"
+               ng-show="vm.product"
+               ng-click="vm.openSharePopup(vm.product)"
+               aria-label="Share">
+                <i class="icon-Share"></i>
+                <span>Share</span>
+            </a>
+        </div>
+    </div>
+    <div class="x:row pd-grid isc-productContainer">
+        <div class="x:col-5 sm:col-12 detail-images x:pr-lg sm:pr-none">
+            <isc-product-images ng-if="vm.product" product="vm.product" image-provider="{{vm.settings.imageProvider}}"></isc-product-images>
+        </div>
+        <div class="x:col-7 sm:col-12 detail-info">
+            <div class="detail-info-top sm:mt-md">
+                <h1 id="tst_productDetail_shortDescription" class="product-name" role="heading" aria-label="{{vm.product.shortDescription}}" aria-level="1">{{vm.product.shortDescription}}</h1>
+                <div class="brand-last-purchase x:row xs:column">
+                    <span class="product-no" ng-if="vm.product.erpNumber"><b>Part #:</b> {{vm.product.erpNumber}}</span>
+                    <span ng-if="vm.lastPurchaseOn" class="xs:ml-none xs:mt-sm" ng-class="{'x:ml-xxl' : vm.product.erpNumber}"><b>Last Purchased On:</b> {{vm.lastPurchaseOn}}</span>
+                    <span ng-if="vm.product.brand" class="xs:ml-none xs:mt-sm" ng-class="{'x:ml-xxl' :  vm.product.erpNumber || vm.lastPurchaseOn}"><b>Brand:</b> {{vm.product.brand.name}} </span>
+                </div>
+            </div>
+            <div class="detail-info-middle">
+                <div class="x:row detail-info-middle-row">
+                    <div class="price-actions-container x:pr-md sm:pr-none">
+                        <div class="price">
+                            <div ng-if="vm.product.canShowPrice && !vm.failedToGetRealTimePrices">
+                                <isc-product-price product="vm.product"></isc-product-price>
+                                <span id="tst_productDetail_unitOfMeasureLabel" ng-if="vm.product.unitOfMeasureDisplay || vm.product.unitOfMeasureDescription" class="um isc-uomDisplay">
+                                    / {{vm.product.unitOfMeasureDescription || vm.product.unitOfMeasureDisplay}}
+                                </span>
+                                <span ng-if="vm.session.billTo.properties.enableListPrice.toLowerCase() === 'true'" class="font-size-16 italic text-normal">(Your Price)</span>
+                                <isc-product-price-saving product="vm.product" currency-symbol="vm.product.currencySymbol"></isc-product-price-saving>
+                            </div>
+                            <div ng-show="vm.product.canShowPrice && !vm.product.quoteRequired && !vm.failedToGetRealTimePrices">
+                                <isc-quantity-break-pricing product-id="vm.product.id" break-prices="vm.product.pricing.unitRegularBreakPrices"></isc-quantity-break-pricing>
+                            </div>
+                            <div class="item-price" ng-if="vm.failedToGetRealTimePrices">
+                                <div>Price Not Available</div>
+                            </div>
+                            <div ng-if="vm.product && !vm.settings.canSeePrices">
+                                <div></div>
+                            </div>
+                            <div class="list-price">
+                                <span ng-show="vm.product.canShowPrice" ng-if="vm.session.billTo.properties.enableListPrice.toLowerCase() === 'true'" class="font-size-14 italic text-normal">{{::vm.basicListPriceDisplay}} / {{vm.product.unitOfMeasureDescription || vm.product.unitOfMeasureDisplay}} (List Price)</span>
+                            </div>
+                        </div>
+
+                        <div class="detail-add">
+                            <div class="fc-um">
+                                <label ng-if="vm.settings.alternateUnitsOfMeasure && vm.product.productUnitOfMeasures.length > 1" class="small-12">U/M:</label>
+                                <isc-unit-of-measure-select-list product="vm.product" alternate-units-of-measure="{{vm.settings.alternateUnitsOfMeasure}}"
+                                                                 display-pack="true" change-unit-of-measure="vm.changeUnitOfMeasure(vm.product)"></isc-unit-of-measure-select-list>
+                            </div>
+                            <div class="add-to-cart-block hide-for-print">
+                                <div ng-show="vm.isQuantityVisible()" class="item-qty x:mr-md">
+                                    <input type="text"
+                                           id="tst_productDetail_qtyOrdered"
+                                           value="1"
+                                           class="qty numerictextbox"
+                                           ng-model="vm.product.qtyOrdered">
+                                </div>
+                                <div class="item-atc-btn">
+                                    <xng-add-to-cart id="tst_productDetail_addToCart"
+                                                     add-to-cart-method="vm.addToCart(vm.product)"
+                                                     ng-show="vm.isAddToCartVisible()"
+                                                     disabled-when="!vm.product.qtyOrdered || vm.product.qtyOrdered == 0 || vm.showUnitError || vm.addingToCart"
+                                                     item="vm.product">
+                                    </xng-add-to-cart>
+                                    <a id="tst_productDetail_configure"
+                                       ng-if="vm.product.canConfigure && (vm.product.styleTraits.length === 0 || vm.styleSelectionCompleted)"
+                                       href="/Configuration/Configure/{{vm.product.erpNumber}}"
+                                       role="button"
+                                       class="button primary btn-configure">Configure</a>
+                                    <a id="tst_productDetail_productSubscription" href="" class="btn primary btn-product-subscription"
+                                       ng-show="vm.product.isSubscription && vm.product.allowedAddToCart && (vm.product.canAddToCart || vm.configurationCompleted || vm.styleSelectionCompleted && !vm.product.canConfigure)"
+                                       ng-click="vm.openProductSubscriptionPopup(vm.product)"
+                                       ng-disabled="!vm.product.qtyOrdered || vm.product.qtyOrdered == 0 || vm.showUnitError">
+                                        Delivery Schedule
+                                    </a>
+                                </div>
+                            </div>
+                            <span class="field-validation-error" ng-if="vm.showUnitError"><span ng-bind="vm.parentProduct.unitOfMeasureDisplay"></span> is not available for this variant.</span>
+                        </div>
+                        <div id="sticky-atc-anchor"></div>
+                        <div class="pdp-action-wrapper hide-for-print">
+                            <div class="pdp-action">
+                                <a id="tst_productDetail_addToWishList"
+                                   href="javascript:void(0);"
+                                   class="secondary link-icon-hover btn-add-to-list md:mb-sm x:flex x:items-center"
+                                   ng-if="vm.product.canAddToWishlist || vm.styleSelectionCompleted"
+                                   ng-click="vm.openWishListPopup(vm.product)" role="button"
+                                   aria-label="Add to Product List">
+                                    <i class="icon-List x:mr-sm"></i>
+                                    <span>Add to Product List</span>
+                                </a>
+                                <a id="tst_productDetail_autoReorder"
+                                   role="button"
+                                   href="javascript:void(0);"
+                                   ng-if="vm.session.properties.showAutoReorder == 'True'"
+                                   class="secondary link-icon-hover btn-auto-reorder md:mb-sm x:flex x:items-center"
+                                   ng-click="vm.autoReorder(vm.product)"
+                                   aria-label="Auto-Reorder">
+                                    <i class="icon-Auto-Reorder x:mr-sm"></i>
+                                    <span>Auto-Reorder</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="availability-shipping-container">
+                        <div ng-if="(!vm.product.isConfigured || vm.product.isFixedConfiguration || vm.configurationCompleted) && !vm.product.isStyleProductParent" class="availability">
+                            <tsp-availability-message is-bulk-message="true" availability="vm.product.availability" failed-to-get-real-time-inventory="vm.failedToGetRealTimeInventory" product-settings="vm.settings" product-id="vm.product.id" configuration="vm.configuration" unit-of-measure="vm.product.unitOfMeasure" page="ProductDetail" track-inventory="vm.product.trackInventory"></tsp-availability-message>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="detail-info-bottom x:row xs:column x:justify-between x:mb-md">
+                <span class="sm:mb-md" ng-if="vm.session.properties.allowCPNEdit !== 'True' && !vm.noCustomerProduct" ng-cloak>
+                    <b>Customer Part #:</b> {{vm.customerProduct.customerName || vm.product.customerName}}
+                </span>
+                <span class="sm:mb-md" ng-if="vm.session.properties.allowCPNEdit === 'True' && !vm.editCPN" ng-cloak ng-class="{'hide-for-print': !vm.customerProduct.customerName || !vm.product.customerName}">
+                    <b>Customer Part #:</b> {{vm.customerProduct.customerName || vm.product.customerName}}
+                    <i class="x:ml-xs pointer-cursor icon-Add hide-for-print" ng-if="vm.noCustomerProduct" ng-click="vm.editCPN = true"><b class="normal">&nbsp;Add</b></i>
+                    <i class="x:ml-xs pointer-cursor icon-Edit hide-for-print" ng-if="!vm.noCustomerProduct" ng-click="vm.editCPN = true"></i>
+                </span>
+                <span class="sm:mb-md customer-part-no" ng-if="vm.editCPN">
+                    <b>Customer Part #:</b>
+                    <xng-field type="text"
+                               name="product-{{vm.product.erpNumber}}"
+                               ng-model="vm.customerProduct.customerName"
+                               placeholder="Part Number"
+                               $xng-validate="{maxLength :  100, isRequired: true}"></xng-field>
+                    <span class="field-validation-message" ng-if="vm.product.isRequired">Part Number Is Required</span>
+                    <i class="icon-Update" ng-click="vm.noCustomerProduct ? vm.addCustomerProduct() : vm.updateCustomerProduct()"></i>
+                </span>
+                <span class="sm:mb-md" ng-if="vm.product.shippingWeight"><b>Shipping Weight:</b> {{vm.product.shippingWeight}}</span>
+            </div>
+
+            <xng-notify ng-if="vm.product.properties.isOversize.toLowerCase() == 'true' || vm.product.isHazardousGood" status="warning" class="x:mb-md">
+                <p class="x:mb-none">This item requires special shipping, additional charges may apply.</p>
+            </xng-notify>
+
+            <div class="pd-cm-wrap">
+                <div ng-show="vm.product.isConfigured && vm.product.configurationDto && vm.product.configurationDto.isKit">
+                    <div ng-repeat="section in vm.product.configurationDto.sections" class="pd-kit">
+                        <div ng-show="section.label || section.sectionName" class="pd-kit-name" style="font-weight: bold">{{section.label || section.sectionName}}:</div>
+                        <div ng-repeat="option in section.options" class="pd-kit-value">
+                            {{option.description}}
+                        </div>
+                    </div>
+                </div>
+                <isc-sorted-attribute-value-list ng-if="!vm.settings.displayAttributesInTabs && (vm.product.attributeTypes.length > 0 || vm.product.brand)" attribute-types="vm.product.attributeTypes" brand="vm.product.brand" maximum-number="5" class="attribute-list"></isc-sorted-attribute-value-list>
+            </div>
+            <div class="product-reviews"></div>
+            <ul ng-if="!vm.settings.displayDocumentsInTabs && vm.product.documents.length > 0" class="doclinks">
+                <li ng-if="vm.languageId === document.languageId || document.languageId === null" ng-repeat="document in vm.product.documents" class="doc-{{$index}}">
+                    <a id="tst_productDetail_{{document.id}}" ng-href="{{document.filePath}}" target="_new">{{document.name}} <em ng-if="document.documentType">({{document.documentType}})</em></a>
+                </li>
+            </ul>
+            <div class="panel" ng-show="vm.product.isConfigured && vm.product.configurationDto && !vm.product.configurationDto.isKit || vm.product.styleTraits.length > 0">
+                <div class="row collapse">
+                    <!-- Configuration part -->
+                    <div ng-show="vm.product.isConfigured && vm.product.configurationDto != null && !vm.product.configurationDto.isKit">
+                        <div ng-repeat="section in vm.product.configurationDto.sections" class="pd-kit">
+                            <span>{{section.label || section.sectionName}}</span>
+                            <select ng-model="vm.configurationSelection[$index]" name="tst_productDetail_configurationSection_{{section.label || section.sectionName}}" ng-change="vm.configChanged()"
+                                    ng-options="option.description for option in section.options track by option.sectionOptionId">
+                                <option value="">Select {{section.label || section.sectionName}}</option>
+                            </select>
+                        </div>
+                    </div>
+                    <!-- Style part -->
+                    <div class="small-12 columns pd-style-opt" ng-repeat="styleTrait in vm.styleTraitFiltered | orderBy: 'sortOrder'">
+                        <div class="style-trait-label-wrapper">
+                            <span class="section-label">{{styleTrait.nameDisplay}}</span>
+                            <a ng-if="styleTrait.displayType === 'Button' || styleTrait.displayType === 'SwatchGrid' || styleTrait.displayType === 'SwatchList'"
+                               href="javascript:void(0);" ng-click="vm.selectStyle(null, styleIndex)">Clear</a>
+                        </div>
+
+                        <isc-product-variant-dropdown ng-if="styleTrait.displayType === 'Dropdown'"
+                                                      style-trait="styleTrait"
+                                                      style-selection="vm.styleSelection"
+                                                      index="styleIndex"
+                                                      style-change="vm.styleChange()"
+                                                      is-style-trait-disabled="vm.isStyleTraitDisabled(styleTraitValueId)">
+                        </isc-product-variant-dropdown>
+                        <isc-product-variant-buttons ng-if="styleTrait.displayType === 'Button'"
+                                                     style-trait="styleTrait"
+                                                     index="styleIndex"
+                                                     style-selection="vm.styleSelection"
+                                                     click-handler="vm.selectStyle(style, index)"
+                                                     is-style-trait-disabled="vm.isStyleTraitDisabled(styleTraitValueId)">
+                        </isc-product-variant-buttons>
+                        <isc-product-variant-swatch-dropdown ng-if="styleTrait.displayType === 'SwatchDropdown'"
+                                                             style-trait="styleTrait"
+                                                             index="styleIndex"
+                                                             style-selection="vm.styleSelection"
+                                                             click-handler="vm.selectStyle(style, index)"
+                                                             is-style-trait-disabled="vm.isStyleTraitDisabled(styleTraitValueId)"
+                                                             toggle-swatch-dropdown="vm.toggleSwatchDropdown(elementId)">
+                        </isc-product-variant-swatch-dropdown>
+                        <isc-product-variant-swatch-grid ng-if="styleTrait.displayType === 'SwatchGrid'"
+                                                         style-trait="styleTrait"
+                                                         index="styleIndex"
+                                                         style-selection="vm.styleSelection"
+                                                         click-handler="vm.selectStyle(style, index)"
+                                                         is-style-trait-disabled="vm.isStyleTraitDisabled(styleTraitValueId)">
+                        </isc-product-variant-swatch-grid>
+                        <isc-product-variant-swatch-list ng-if="styleTrait.displayType === 'SwatchList'"
+                                                         style-trait="styleTrait"
+                                                         index="styleIndex"
+                                                         style-selection="vm.styleSelection"
+                                                         click-handler="vm.selectStyle(style, index)"
+                                                         is-style-trait-disabled="vm.isStyleTraitDisabled(styleTraitValueId)">
+                        </isc-product-variant-swatch-list>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div ng-show="vm.product.specifications.length > 0 || vm.product.attributeTypes.length > 0 || vm.product.documents.length > 0 || vm.product.brand.name" class="x:row pd-specs">
+        <div id="tst_productDetail_specifications" class="detail-specs easy-resp-tabs">
+            <ul class="resp-tabs-list hide-for-print" role="tablist">
+                <li>
+                    <a href="javascript:void(0);" role="button">Description</a>
+                </li>
+                <li ng-if="vm.settings.displayAttributesInTabs && vm.settings.attributesTabSortOrder === 'DisplayFirst' && (vm.product.attributeTypes.length > 0 || vm.product.brand.name)">
+                    <a href="javascript:void(0);" role="button">Item Specs</a>
+                </li>
+                <li ng-if="vm.settings.displayDocumentsInTabs && vm.settings.documentsTabSortOrder === 'DisplayFirst' && vm.product.documents.length > 0">
+                    <a href="javascript:void(0);" role="button">Documents</a>
+                </li>
+                <li ng-repeat="specification in vm.product.specifications | filter: { isActive: 'true' } | orderBy: 'sortOrder'" ng-class="{active: ($first)}">
+                    <a href="javascript:void(0);" role="button">{{specification.nameDisplay}}</a>
+                </li>
+                <li ng-if="vm.settings.displayAttributesInTabs && vm.settings.attributesTabSortOrder === 'DisplayLast' && (vm.product.attributeTypes.length > 0 || vm.product.brand.name)">
+                    <a href="javascript:void(0);" role="button">Item Specs</a>
+                </li>
+                <li ng-if="vm.settings.displayDocumentsInTabs && vm.settings.documentsTabSortOrder === 'DisplayLast' && vm.product.documents.length > 0">
+                    <a href="javascript:void(0);" role="button">Documents</a>
+                </li>
+                <li ng-if="vm.product.properties.isProposition65.toLowerCase() == 'true' || vm.product.isHazardousGood">
+                    <a href="javascript:void(0);" role="button">Compliance & Restrictions</a>
+                </li>
+
+            </ul>
+            <div class="resp-tabs-container">
+                <div id="tst_productDetail_htmlContent" ng-bind-html="vm.product.htmlContent|trusted"></div>
+                <div ng-if="vm.settings.displayAttributesInTabs && vm.settings.attributesTabSortOrder === 'DisplayFirst' && (vm.product.attributeTypes.length > 0 || vm.product.brand.name)">
+                    <table class="info-tbl spec-attributes">
+                        <tbody>
+                            <tr ng-if="vm.product.brand.name" class="row">
+                                <td class="col-label xs:col-6 xl:col-3 x:py-md"><b>Brand</b></td>
+                                <td class="col-value xs:col-6 xl:col-9 x:py-md" ng-bind="vm.product.brand.name"></td>
+                            </tr>
+                            <tr ng-repeat="attributeType in vm.product.attributeTypes | orderBy : ['label', 'name']" class="row">
+                                <td class="col-label xs:col-6 xl:col-3 x:py-md"><b ng-bind="attributeType.label || attributeType.name"></b></td>
+                                <td class="col-value xs:col-6 xl:col-9 x:py-md"><isc-no-element ng-repeat="attributeValue in attributeType.attributeValues | orderBy  : ['sortOrder','valueDisplay']">{{attributeValue.valueDisplay}}{{$last ? '' : ', '}}</isc-no-element></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div ng-if="vm.settings.displayDocumentsInTabs && vm.settings.documentsTabSortOrder === 'DisplayFirst' && vm.product.documents.length > 0">
+                    <ul class="spec-documents">
+                        <li ng-if="vm.languageId === document.languageId || document.languageId === null" ng-repeat="document in (orderedDocuments = (vm.product.documents | orderBy : 'documentType'))" class="doc-{{$index}}">
+                            <div ng-if="document.documentType && document.documentType !== orderedDocuments[$index - 1].documentType" class="doc-type"><strong ng-bind="document.documentType"></strong></div>
+                            <a ng-href="{{document.filePath}}" target="_new">{{document.name}}</a>
+                        </li>
+                    </ul>
+                </div>
+                <div ng-repeat="specification in vm.product.specifications | filter: { isActive: 'true' } | orderBy: 'sortOrder'" ng-bind-html="specification.htmlContent|trusted"></div>
+                <div ng-if="vm.settings.displayAttributesInTabs && vm.settings.attributesTabSortOrder === 'DisplayLast' && (vm.product.attributeTypes.length > 0 || vm.product.brand.name)">
+                    <table class="info-tbl spec-attributes">
+                        <tbody>
+                            <tr ng-if="vm.product.brand.name" class="row">
+                                <td class="col-label small-6">Brand</td>
+                                <td class="col-value small-6" ng-bind="vm.product.brand.name"></td>
+                            </tr>
+                            <tr ng-repeat="attributeType in vm.product.attributeTypes | orderBy : ['label', 'name']" class="row">
+                                <td class="col-label small-6" ng-bind="attributeType.label || attributeType.name"></td>
+                                <td class="col-value small-6"><isc-no-element ng-repeat="attributeValue in attributeType.attributeValues | orderBy  : ['sortOrder','valueDisplay']">{{attributeValue.valueDisplay}}{{$last ? '' : ', '}}</isc-no-element></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div ng-if="vm.settings.displayDocumentsInTabs && vm.settings.documentsTabSortOrder === 'DisplayLast' && vm.product.documents.length > 0">
+                    <ul class="spec-documents">
+                        <li ng-if="vm.languageId === document.languageId || document.languageId === null" ng-repeat="document in (orderedDocuments = (vm.product.documents | orderBy : 'documentType'))" class="doc-{{$index}}">
+                            <div ng-if="document.documentType && document.documentType !== orderedDocuments[$index - 1].documentType" class="doc-type"><strong ng-bind="document.documentType"></strong></div>
+                            <a ng-href="{{document.filePath}}" target="_new">{{document.name}}</a>
+                        </li>
+                    </ul>
+                </div>
+                <div ng-if="vm.product.properties.isProposition65.toLowerCase() == 'true' || vm.product.isHazardousGood">
+                    <div class="x:column">
+                        <span ng-if="vm.product.properties.isProposition65.toLowerCase() == 'true'" class="x:mb-md x:row">
+                            <img src="https://tacomascrew-integration.insitesofthosting.com/userfiles/prop65.png" alt="Proposition65" />
+                            <b class="x:ml-md">WARNING Potential Cancer and Reproductive Harm - <a href="https://www.tacomascrew.com/prop-65">https://www.tacomascrew.com/prop-65</a></b>
+                        </span>
+                        <span ng-if="vm.product.isHazardousGood" class="x:row">
+                            <img src="https://tacomascrew-integration.insitesofthosting.com/userfiles/hazmat_logo.png" alt="Hazardous good" />
+                            <b class="x:ml-md">Hazardous Material</b>
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <tsp-product-sticky-atc ng-if="::vm.product"></tsp-product-sticky-atc>
+</div>
+
+<script type="text/ng-template" id="/PartialViews/Catalog-TellAFriendPopup">
+    <div id="popup-tell-a-friend" class="small reveal-modal product-detail popup-share" role="dialog" data-reveal data-reveal-init tabindex="-1" aria-hidden="true" aria-labelledby="tellAFriendPopupTitle">
+    <div class="modal-wrapper" role="document">
+        <div class="reveal-modal-bg"></div>
+        <div class="modal-wrap">
+            <div class="modal-title">
+                <h3 id="tellAFriendPopupTitle">Share with a Friend</h3>
+            </div>           
+            <form novalidate id="tellAFriendForm" name="vm.tellAFriendForm" class="custom" ng-hide="vm.isSuccess" ng-submit="vm.shareWithFriend()">
+                <div class="modal-body">
+                    <xng-field type="text"
+                               label="Friend's Name"
+                               name="friendsName"
+                               ng-model="vm.tellAFriendModel.friendsName"
+                               $xng-validate="{ isRequired : true, maxLength: 100 }"
+                               wrapper-class="share-name">
+                    </xng-field>
+                    <xng-field type="email"
+                               label="Friend's Email"
+                               name="friendsEmail"
+                               ng-model="vm.tellAFriendModel.friendsEmailAddress"
+                               $xng-validate="{ isRequired : true, maxLength: 100 }"
+                               wrapper-class="share-email">
+                    </xng-field>
+                    <xng-field type="text"
+                               label="Your Name"
+                               name="yourName"
+                               ng-model="vm.tellAFriendModel.yourName"
+                               $xng-validate="{ isRequired : true, maxLength: 100 }"
+                               wrapper-class="share-you">
+                    </xng-field>
+                    <xng-field type="email"
+                               label="Your Email"
+                               name="yourEmail"
+                               ng-model="vm.tellAFriendModel.yourEmailAddress"
+                               $xng-validate="{ isRequired : true, maxLength: 100 }"
+                               wrapper-class="share-youmail">
+                    </xng-field>
+                    <xng-field type="textarea"
+                               label="Your Message"
+                               name="yourMessage"
+                               ng-model="vm.tellAFriendModel.yourMessage"
+                               $autofocus="autofocus"
+                               $xng-validate="{ isRequired : true, maxLength: 300 }"
+                               wrapper-class="share-msg x:mb-none">
+                    </xng-field>
+                    <div class="row x:mt-md" style="padding: 0;">
+                        
+                    </div>
+                </div>
+                <div class="modal-actions">
+                    <div class="button-group-left">
+                        <button id="tst_productDetail_shareSubmitt" ng-disabled="vm.inProgress" type="submit" class="button primary small btn-create-wishlist">Share</button>
+                        <button ng-click="vm.closeModal()" class="button secondary small" type="button">Cancel</button>
+                    </div>
+                </div>
+                <xng-notify ng-if="vm.isError" status="error" hide-close-button="true" class="x:pr-sm x:mx-xxl x:mt-md">
+                    <span>Email was not successfully sent, please verify form inputs.</span>
+                </xng-notify>
+                
+            </form>
+            <xng-notify id="tst_productDetail_shareSubmitMessage"  ng-if="vm.isSuccess" status="success" hide-close-button="true" class="x:pr-sm x:mx-xxl x:mt-md">
+                <span>An email was successfully sent.</span>
+            </xng-notify>
+            <button class="close-reveal-modal" aria-label="Close"></button>
+        </div>
+    </div>
+</div>
+</script>
+<script type="text/ng-template" id="/PartialViews/Catalog-CrossSellCarousel">
+    
+<div>
+    <!-- wrapping div is used due to a get around a bug in angular 1.3 that prevents you from using ng-if on the root node of a template
+        when the directive has replace = true. https://github.com/angular/angular.js/issues/9837 -->
+    <div class="row" role="complementary" ng-if="vm.showCrossSellCarousel()" ng-cloak>
+        <div class="medium-12 large-12 columns">
+            <div class="carousel-wrapper tst_crossSellProduct_carousel">
+                <div class="cs-carousel">
+
+                    <ul class="items slides tst_crossSellProduct_slides">
+                        <li id="tst_crossSellProduct_{{::crossSellProduct.id}}" class="medium-3 large-3 columns isc-productContainer tst_crossSellProduct_productContainer" ng-repeat="crossSellProduct in vm.crossSellProducts track by crossSellProduct.id">
+                            <div class="item-wrap">
+
+                                <div class="carousel-item-equalize">
+                                    <div class="thumb-wrap">
+                                        <div class="item-thumb">
+                                            <a ng-href="{{::crossSellProduct.productDetailUrl}}">
+                                                <img xng-image lazy-src="{{::crossSellProduct.mediumImagePath}}" class="lazyload lazyload"  alt="{{::crossSellProduct.altText}}" />
+                                            </a>
+                                        </div>
+                                    </div>
+                                    <isc-product-brand product="crossSellProduct" carousel-includes-brands="vm.carouselIncludesBrands"></isc-product-brand>
+
+                                    <div class="item-name">
+                                        <a ng-href="{{::crossSellProduct.productDetailUrl}}">{{::crossSellProduct.shortDescription}}</a>
+                                    </div>
+
+                                    <div class="product-info">
+                                        <div class="item-num">
+                                            <span class="item-num-sku">{{::crossSellProduct.erpNumber}}</span>
+                                            <span class="item-num-mfg" ng-if="::(!!crossSellProduct.manufacturerItem)">MFG #: {{::crossSellProduct.manufacturerItem}}</span>
+                                            <span class="item-num-my" ng-if="::(!!crossSellProduct.customerName)">My Part #: {{::crossSellProduct.customerName}}</span>
+                                        </div>
+
+                                        <div class="price" ng-if="!vm.failedToGetRealTimePrices">
+                                            <isc-product-price product="crossSellProduct" id-key="" ng-if="::crossSellProduct.canShowPrice"></isc-product-price>
+                                            <span class="um displayUnitOfMeasure" ng-if="vm.showUnitOfMeasureLabel(crossSellProduct)">
+                                                <span class="um-sep">/</span>
+                                                <span class="selected-uom">{{crossSellProduct.unitOfMeasureDescription || crossSellProduct.unitOfMeasureDisplay}}</span>
+                                            </span>
+                                            <isc-product-price-saving product="crossSellProduct" currency-symbol="crossSellProduct.currencySymbol"></isc-product-price-saving>
+                                            <div ng-if="vm.showQuantityBreakPricing(crossSellProduct)">
+                                                <isc-quantity-break-pricing product-id="crossSellProduct.id" block="crossSell" break-prices="crossSellProduct.pricing.unitRegularBreakPrices"></isc-quantity-break-pricing>
+                                            </div>
+                                        </div>
+                                        <div class="price" ng-if="vm.failedToGetRealTimePrices">
+                                            <div>Price Not Available</div>
+                                        </div>
+                                        <div class="um-pack" ng-if="::crossSellProduct.canShowUnitOfMeasure">
+                                            <div class="um">
+                                                <label ng-if="::vm.showUnitOfMeasure(crossSellProduct)">U/M:</label>
+                                                <isc-unit-of-measure-select-list product="crossSellProduct" alternate-units-of-measure="{{::vm.productSettings.alternateUnitsOfMeasure}}" display-pack="true" change-unit-of-measure="vm.changeUnitOfMeasure(crossSellProduct)"></isc-unit-of-measure-select-list>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="actions-block">
+                                        <div class="item-qty" ng-if="crossSellProduct.canAddToCart">
+                                            <input type="text" ng-model="crossSellProduct.qtyOrdered" ng-init="crossSellProduct.qtyOrdered = crossSellProduct.minimumOrderQty || 1" class="qty numerictextbox tst_crossSellProduct_qtyOrdered" />
+                                        </div>
+                                        <div class="action">
+                                            <button class="btn primary btn-add-cart tst_crossSellProduct_addToCart" ng-click="vm.addToCart(crossSellProduct)" ng-if="crossSellProduct.canAddToCart" ng-disabled="!crossSellProduct.qtyOrdered || crossSellProduct.qtyOrdered == 0 || vm.addingToCart|| (!crossSellProduct.pricing.requiresRealTimePrice && crossSellProduct.pricing.actualPrice <= 0)">Add to Cart</button>
+                                        </div>
+                                        <a href="javascript:void(0);" class="btn secondary btn-add-list isc-addToWishlistPopup tst_crossSellProduct_addToWishlist" ng-click="vm.openWishListPopup(crossSellProduct)" ng-if="crossSellProduct.canAddToWishlist">Add to List</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <a href="#" class="carousel-control-nav carousel-control-prev flex-prev" aria-label="Previous"><span></span></a>
+                <a href="#" class="carousel-control-nav carousel-control-next flex-next" aria-label="Next"><span></span></a>
+            </div>
+
+        </div>
+    </div>
+</div>
+</script>
+<script type="text/ng-template" id="/PartialViews/Catalog-ProductImages">
+    <div class="product-images">
+    <ul class="images-carousel-wrapper hide-for-print" ng-if="vm.product.productImages.length > 1">
+        <li id="tst_productDetailPage_{{vm.prefix}}Thumbnail_{{image.sortOrder}}"
+            class="isc-imageContainer"
+            ng-class="{'active': image.mediumImagePath === vm.selectedImage.mediumImagePath}"
+            ng-repeat="image in vm.product.productImages | limitTo:vm.numberOfImages:vm.startIndex" ng-click="vm.selectImage(image)">
+            <img ng-if="image.imageType === 'Static'" class="tst_productDetailPage_thumbnail" ng-src="{{image.smallImagePath ? image.smallImagePath : image.mediumImagePath}}" alt="{{image.altText}}" increment-images-loaded />
+            <img ng-if="vm.imageProvider === 'SIRV' && image.imageType === '360'" ng-src="{{image.mediumImagePath.split('?')[0] + '?thumb'}}" alt="{{image.altText}}" increment-images-loaded />
+        </li>
+        <li class="images-carousel-wrapper-nav" ng-if="!vm.hideImagesArrow">
+            <button type="button" role="presentation" class="button-icon icon-Caret-Left prev" ng-click="vm.prevImage()" ng-disabled="vm.startIndex == 0"></button>
+            <button type="button" role="presentation" class="button-icon icon-Caret-Right next" ng-click="vm.nextImage()" ng-disabled="(vm.startIndex + vm.numberOfImages) == vm.product.productImages.length"></button>
+        </li>
+    </ul>
+    <a id="tst_productDetail_imageZoom" href="javascript:;" class="main-image" data-reveal-id="imgZoom" aria-label="Zoom">
+        <img ng-if="!vm.selectedImage.imageType || vm.selectedImage.imageType === 'Static'" id="{{vm.mainPrefix}}ProductImage" class="tst_productDetailPage_mainImage" ng-src="{{vm.selectedImage.mediumImagePath}}" alt="{{vm.selectedImage.altText}}">
+        <div ng-if="vm.imageProvider === 'SIRV' && vm.selectedImage.imageType === '360'" class="Sirv sirv-image" data-src="{{vm.selectedImage.mediumImagePath}}"></div>
+        <span class="expand-icon icon-Expand1 hide-for-print"></span>
+    </a>
+    <div id="imgZoom" class="product-detail reveal-modal modal-zoom medium" data-reveal data-reveal-init tabindex="-1" role="dialog" aria-hidden="true">
+        <div class="modal-wrapper" role="document">
+            <div class="reveal-modal-bg"></div>
+            <div class="modal-wrap">
+                <div class="modal-body">
+                    <img ng-if="vm.selectedImage.imageType === 'Static'" id="{{vm.zoomPrefix}}ProductImage" class="tst_productDetailPage_zoomImage imgZoom" ng-src="{{vm.selectedImage.largeImagePath ? vm.selectedImage.largeImagePath : vm.selectedImage.mediumImagePath}}" alt="{{vm.selectedImage.altText}}">
+                    <div ng-if="vm.imageProvider === 'SIRV' && vm.selectedImage.imageType === '360'" class="Sirv sirv-image" data-src="{{vm.selectedImage.mediumImagePath}}"></div>
+                    <div class="zoom-carousel-wrapper">
+                        <isc-product-image-carousel ng-if="vm.showCarouselOnZoomModal" product-images="vm.product.productImages" selected-image="vm.selectedImage" prefix="zoom"
+                                                    max-tries="2000" get-carousel-width="vm.getZoomImageWidth()" image-provider="{{::vm.imageProvider}}"></isc-product-image-carousel>
+                    </div>
+                </div>
+                <button class="close-reveal-modal" aria-label="Close"></button>
+            </div>
+        </div>
+    </div>
+</div>
+</script>
+<script type="text/ng-template" id="/PartialViews/Catalog-ProductImageCarousel">
+    <div id="{{vm.prefix}}-img-carousel-wrapper" class="images-carousel-wrapper">
+    <ul id="{{vm.prefix}}-img-carousel" 
+        class="items slides" ng-if="vm.productImages.length > 1"
+        xng-carousel="::vm.productImages.length > 0"
+        autoplay="false"
+        nav="true"
+        dots="false"
+        slideBy="1"
+        margin="16"
+        rewind="true"
+        responsive="{0: 2, 768: 4,1024: 6, 1400 :8}">
+        <li id="tst_productDetailPage_{{vm.prefix}}Thumbnail_{{image.sortOrder}}" 
+            class="isc-imageContainer" ng-class="{'active': image.mediumImagePath === vm.selectedImage.mediumImagePath}"
+            ng-repeat="image in vm.productImages" ng-click="vm.selectImage(image)">
+                <img xng-image lazy-src="{{image.smallImagePath ? image.smallImagePath : image.mediumImagePath}}" class="lazyload lazyload"  ng-if="image.imageType === 'Static'" alt="{{image.altText}}" />
+                <img xng-image lazy-src="{{image.mediumImagePath.split('?')[0] + '?thumb'}}" class="lazyload lazyload"  ng-if="vm.imageProvider === 'SIRV' && image.imageType === '360'" alt="{{image.altText}}" />
+        </li>
+    </ul>
+</div>
+
+</script>
+<script type="text/ng-template" id="/PartialViews/Catalog-TspProductStickyAtc">
+    <div class="product-sticky-atc print-hide">
+    <div class="x:row">
+        <div class="x:col-12 main-column x:px-lg">
+            <div class="detail-thumb center-img">
+                <img xng-image lazy-src="{{vm.product.smallImagePath}}" class="lazyload lazyload"  alt="{{vm.product.altText}}" />
+            </div>
+
+            <div class="detail-desc">
+                <div class="x:mb-sm">
+                    <span class="product-short-description" data-ng-bind-html="vm.product.shortDescription" data-ellipsis></span>
+                </div>
+                <div ng-if="(!vm.product.isConfigured || vm.product.isFixedConfiguration || vm.configurationCompleted) && !vm.product.isStyleProductParent" class="availability">
+                    <isc-availability-message availability="vm.product.availability" failed-to-get-real-time-inventory="vm.failedToGetRealTimeInventory" product-settings="vm.settings" product-id="vm.product.id" configuration="vm.configuration" unit-of-measure="vm.product.unitOfMeasure" page="ProductDetail" track-inventory="vm.product.trackInventory"></isc-availability-message>
+                </div>
+            </div>
+
+            <div class="detail-action">
+                <div class="sticky-price">
+                    <div ng-if="vm.product.canShowPrice && !vm.failedToGetRealTimePrices" class="pdp-price-um">
+                        <isc-product-price product="vm.product"></isc-product-price>
+                        <span id="tst_productDetail_Stick_Atc_unitOfMeasureLabel" ng-if="vm.product.unitOfMeasureDisplay || vm.product.unitOfMeasureDescription" class="um isc-uomDisplay">
+                            / {{vm.product.unitOfMeasureDescription || vm.product.unitOfMeasureDisplay}}
+                        </span>
+                    </div>
+                    <div class="item-price" ng-if="vm.failedToGetRealTimePrices">
+                        <div>Price Not Available</div>
+                    </div>
+                    <div ng-if="vm.product && !vm.settings.canSeePrices">
+                        <a href="/MyAccount/SignIn" isc-redirect-to-sign-in return-to-url="true" class="sign-in">
+                            Log In to See Pricing
+                        </a>
+                    </div>
+                </div>
+
+                <div class="detail-add-extras">
+                    <div class="x:row x:no-wrap">
+                        <input id="tst_productDetail_qtyOrdered-sticky"
+                               ng-if="vm.product.canEnterQuantity || vm.configurationCompleted || vm.styleSelectionCompleted && !vm.product.canConfigure"
+                               type="text" value="1"
+                               class="numerictextbox small-field qty-input" ng-model="vm.product.qtyOrdered">
+                        <isc-unit-of-measure-select-list product="vm.product"
+                                                         alternate-units-of-measure="{{vm.settings.alternateUnitsOfMeasure}}"
+                                                         display-pack="true"
+                                                         change-unit-of-measure="vm.changeUnitOfMeasure(vm.product)"
+                                                         class="fc-uom">
+                        </isc-unit-of-measure-select-list>
+                        <xng-add-to-cart id="tst_productDetail_Stick_Atc_addToCart"
+                                         add-to-cart-method="vm.addToCart(vm.product)"
+                                         disabled-when="!vm.product.qtyOrdered || vm.product.qtyOrdered == 0 || vm.showUnitError || vm.addingToCart"
+                                         item="vm.product">
+                        </xng-add-to-cart>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+</script>
+<script type="text/ng-template" id="/PartialViews/Catalog-ProductDetailsVariantDropdown">
+    <div>
+    <select name="{{'tst_styleSelect_' + styleTrait.name}}" ng-model="styleSelection[index]" ng-change="styleChange(styleSelection[index], {{index}})"
+            ng-options="style.valueDisplay disable when isStyleTraitDisabled({ styleTraitValueId: style.styleTraitValueId }) for style in styleTrait.styleValues | orderBy: 'sortOrder' track by style.styleTraitValueId">
+        <option value="">{{styleTrait.unselectedValue ? "" : "Select"}} {{styleTrait.unselectedValue ? styleTrait.unselectedValue : styleTrait.nameDisplay}}</option>
+    </select>
+</div>
+</script>
+<script type="text/ng-template" id="/PartialViews/Catalog-ProductDetailsVariantButtons">
+    <div name="{{'tst_styleButtonGroup_' + styleTrait.name}}">
+    <button id="{{'tst_styleButton_' + style.valueDisplay}}" ng-repeat="style in styleTrait.styleValues" ng-click="clickHandler({ style: style, index: index })"
+            role="button" title="{{style.valueDisplay}}" 
+            ng-class="styleSelection[index].styleTraitValueId === style.styleTraitValueId ? 'btn secondary btn-swatch' : 'btn tertiary btn-swatch'" 
+            ng-disabled="isStyleTraitDisabled({ styleTraitValueId: style.styleTraitValueId })">
+        {{ style.valueDisplay }}
+    </button>
+</div>
+</script>
+<script type="text/ng-template" id="/PartialViews/Catalog-ProductDetailsVariantSwatchDropdown">
+    <div id="swatch_dropdown_id" class="swatch-dropdown">
+    <button ng-if="!styleSelection[index]" class="swatch-dropdown-select" ng-click="toggleSwatchDropdown({ elementId: styleTrait.styleTraitId })">
+        <div>
+            <span>{{styleTrait.unselectedValue ? "" : "Select"}} {{styleTrait.unselectedValue ? styleTrait.unselectedValue : styleTrait.nameDisplay}}</span>
+        </div>
+    </button>
+    <button ng-if="styleSelection[index]" class="swatch-dropdown-select" ng-click="toggleSwatchDropdown({ elementId: styleTrait.styleTraitId })">
+        <div class="swatch-dropdown-selected-swatch">
+            <div class="swatch-dropdown-container">
+                <img ng-if="styleSelection[index].swatchType === 'Image'" ng-src="{{ styleSelection[index].swatchImageValue }}"
+                        alt="{{ styleSelection[index].valueDisplay }}" class="swatch" />
+                <span ng-if="styleSelection[index].swatchType === 'Color' || !styleSelection[index].swatchType" class="swatch"
+                        ng-style="{'background-color': styleSelection[index].swatchColorValue ? '#{{styleSelection[index].swatchColorValue}}' : '#36454F'}"
+                        title="{{ styleSelection[index].valueDisplay }}" />
+            </div>
+            <span class="swatch-dropdown-text">{{styleSelection[index].valueDisplay}}</span>
+        </div>
+    </button>
+    <div id="swatchDropdownList_{{styleTrait.styleTraitId}}" class="swatch-dropdown-list swatch-dropdown-selected-item">
+        <div>
+            <button ng-click="clickHandler({ style: undefined, index: index })" class="swatch-dropdown-option">
+                <span>{{styleTrait.unselectedValue ? "" : "Select"}} {{styleTrait.unselectedValue ? styleTrait.unselectedValue : styleTrait.nameDisplay}}</span>
+            </button>
+        </div>
+        <div ng-repeat="style in styleTrait.styleValues">
+            <button ng-click="clickHandler({ style: style, index: index })" id="tst_swatchDropdown_{{style.styleTraitValueId}}" 
+                    ng-class="{'swatch-current-container': style.styleTraitValueId === styleSelection[index].styleTraitValueId}" 
+                    class="swatch-dropdown-option"
+                    ng-disabled="isStyleTraitDisabled({ styleTraitValueId: style.styleTraitValueId })">
+                <div class="swatch-dropdown-item">
+                    <div class="swatch-dropdown-container" ng-class="{'swatch-current': style.styleTraitValueId === styleSelection[index].styleTraitValueId}">
+                        <img ng-if="style.swatchType === 'Image'" ng-src="{{ style.swatchImageValue ? style.swatchImageValue : '' }}"
+                                alt="{{ style.valueDisplay }}" class="swatch"/>
+                        <span ng-if="style.swatchType === 'Color' || !style.swatchType" class="swatch"
+                                ng-style="{'background-color': style.swatchColorValue ? '#{{style.swatchColorValue}}' : '#36454F'}"
+                                title="{{ style.valueDisplay }}"/>
+                        <span ng-if="isStyleTraitDisabled({ styleTraitValueId: style.styleTraitValueId })" class="swatch-disabled">
+                                <svg
+                                    xmlns="http://www.w3.org/2000/svg"
+                                    width="26"
+                                    height="26"
+                                    viewBox="0 0 25 25"
+                                    fill="none"
+                                    stroke="black"
+                                    stroke-width="2"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                >
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <line x1="4.93" y1="4.93" x2="19.07" y2="19.07"></line>
+                                </svg>
+                        </span>
+                    </div>
+                    <span ng-if="styleTrait.displayTextWithSwatch" class="swatch-dropdown-text">{{style.valueDisplay}}</span>
+                </div>
+            </button>
+        </div>
+    </div>
+</div>
+</script>
+<script type="text/ng-template" id="/PartialViews/Catalog-ProductDetailsVariantSwatchGrid">
+    <div class="swatch-grid">
+    <ul>
+        <li class="swatch-grid-item" ng-repeat="style in styleTrait.styleValues">
+            <button ng-click="clickHandler({ style: style, index: index })" id="tst_swatchGrid_{{style.styleTraitValueId}}" 
+                    ng-class="{'swatch-current-container': style.styleTraitValueId === styleSelection[index].styleTraitValueId}" 
+                    class="swatch-grid-option"
+                    ng-disabled="isStyleTraitDisabled({ styleTraitValueId: style.styleTraitValueId })">
+                <div class="swatch-grid-container" ng-class="{'swatch-current': style.styleTraitValueId === styleSelection[index].styleTraitValueId}">
+                    <img ng-if="style.swatchType === 'Image'" ng-src="{{ style.swatchImageValue ? style.swatchImageValue : '' }}"
+                            alt="{{ style.valueDisplay }}" class="swatch"/>
+                    <span ng-if="style.swatchType === 'Color' || !style.swatchType" class="swatch"
+                            ng-style="{'background-color': style.swatchColorValue ? '#{{style.swatchColorValue}}' : '#36454F'}"
+                            title="{{ style.valueDisplay }}"/>
+                    <span ng-if="isStyleTraitDisabled({ styleTraitValueId: style.styleTraitValueId })" class="swatch-disabled">
+                        <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            width="26"
+                            height="26"
+                            viewBox="0 0 25 25"
+                            fill="none"
+                            stroke="black"
+                            stroke-width="2"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                        >
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <line x1="4.93" y1="4.93" x2="19.07" y2="19.07"></line>
+                        </svg>
+                    </span>
+                </div>
+                <span ng-if="styleTrait.displayTextWithSwatch" class="swatch-grid-text">{{style.valueDisplay}}</span>
+            </button>
+        </li>
+    </ul>
+</div>
+</script>
+<script type="text/ng-template" id="/PartialViews/Catalog-ProductDetailsVariantSwatchList">
+    <div class="swatch-list">
+    <ul>
+        <li class="swatch-list-item" ng-repeat="style in styleTrait.styleValues">
+            <button ng-click="clickHandler({ style: style, index: index })" id="tst_swatchList_{{style.styleTraitValueId}}" 
+                    ng-class="{'swatch-current-container': style.styleTraitValueId === styleSelection[index].styleTraitValueId}"
+                    class="swatch-list-option"
+                    ng-disabled="isStyleTraitDisabled({ styleTraitValueId: style.styleTraitValueId })">
+                <div class="swatch-list-container" ng-class="{'swatch-current': style.styleTraitValueId === styleSelection[index].styleTraitValueId}">
+                    <img ng-if="style.swatchType === 'Image'" ng-src="{{ style.swatchImageValue ? style.swatchImageValue : '' }}"
+                            alt="{{ style.valueDisplay }}" class="swatch" />
+                    <span ng-if="style.swatchType === 'Color' || !style.swatchType" class="swatch"
+                            ng-style="{'background-color': style.swatchColorValue ? '#{{style.swatchColorValue}}' : '#36454F'}"
+                            title="{{ style.valueDisplay }}"/>
+                    <span ng-if="isStyleTraitDisabled({ styleTraitValueId: style.styleTraitValueId })" class="swatch-disabled">
+                        <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            width="26"
+                            height="26"
+                            viewBox="0 0 25 25"
+                            fill="none"
+                            stroke="black"
+                            stroke-width="2"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                        >
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <line x1="4.93" y1="4.93" x2="19.07" y2="19.07"></line>
+                        </svg>
+                    </span>
+                </div>
+                <span ng-if="styleTrait.displayTextWithSwatch" class="swatch-list-text">{{style.valueDisplay}}</span>
+            </button>
+        </li>
+    </ul>
+</div>
+</script>
+    
+    
+
+
+        
+<div class="widget-webcrosssells  " ng-controller="ProductCarouselController as vm"
+     product-carousel-type="RelatedProducts"
+     related-product-type="CrossSell"
+     is-product-detail-page="true"
+     number-of-products-to-display="10"
+     seed-with-manually-assigned=""
+     enable-dynamic-recommendations="true"
+     product-carousel-id="6ad1934b-7117-4c6b-ab0a-7cf30437f2e7"
+     selected-category-ids=""
+     is-catalog-page="false"
+     is-brand-detail-page="false"
+     role="complementary">
+    <h4 ng-if="vm.showCarousel()" ng-cloak class="x:row x:mb-sm x:justify-center">You Might Also Be Interested In</h4>
+    <ul class="x:row x:px-sm tsp-carousel products-carousel owl-nav-out" 
+        ng-if="vm.showCarousel()"
+        xng-carousel="vm.products.length"
+        autoplay="false" nav="true"
+        dots="true"
+        slideBy="1"
+        rewind="true"
+        margin="0"
+        responsive="{0: 1, 768: 2,1024: 3, 1400 :4}"
+        ng-cloak>
+        <li id="tst_productCarouselCrossSell_{{product.id}}" class="x:column x:pa-sm tst_productCarouselCrossSell_productContainer" ng-repeat="product in vm.products track by $id(product)">
+            <div class="tsp-product-item x:column x:justify-between">
+                <div class="top-section">
+                    <div class="item-thumb x:mb-lg">
+                        <a ng-href="{{product.productDetailUrl}}" aria-label="{{product.altText}}">
+                            <img xng-image lazy-src="{{product.mediumImagePath}}" class="lazyload lazyload"  alt="{{product.altText}}" />
+                        </a>
+                        <div class="item-secondary-actions bg-ui-03 x:pa-lg x:row x:justify-between">
+                            
+                            <a href="javascript:void(0);" class="isc-addToWishlistPopup tst_productCarouselCrossSell_addToWishlist" ng-click="vm.openWishListPopup(product)" ng-if="product.canAddToWishlist">Add to Product List</a>
+                            
+                            <a href="javascript:void(0);" ng-if="vm.session.properties.showAutoReorder === 'True'" ng-click="vm.autoReorder(product)">Auto-Reorder</a>
+                        </div>
+                    </div>
+                    <div class="item-price x:px-lg x:mb-sm">
+                        <div ng-if="!vm.failedToGetRealTimePrices">
+                            <isc-product-price product="product" id-key="{{vm.productCarouselType}}" ng-if="product.canShowPrice"></isc-product-price>
+                            <span class="um displayUnitOfMeasure" ng-if="vm.showUnitOfMeasureLabel(product)">
+                                <span class="um-sep">/</span>
+                                <span class="selected-uom">{{product.unitOfMeasureDescription || product.unitOfMeasureDisplay}}</span>
+                            </span>
+                            <br />
+                            <isc-product-price-saving product="product" currency-symbol="product.currencySymbol"></isc-product-price-saving>
+                            <div class="d-block" ng-show="pvm.showQuantityBreakPricing(product)">
+                                <isc-quantity-break-pricing product-id="product.id" block="crossSell" break-prices="product.pricing.unitRegularBreakPrices"></isc-quantity-break-pricing>
+                            </div>
+                        </div>
+                        <div ng-if="vm.failedToGetRealTimePrices">
+                            <div>Price Not Available</div>
+                        </div>
+                        
+                        <div class="um-pack" ng-if="product.canShowUnitOfMeasure">
+                            <div class="um">
+                                <label ng-if="vm.showUnitOfMeasure(product)">U/M:</label>
+                                <isc-unit-of-measure-select-list product="product" alternate-units-of-measure="{{vm.productSettings.alternateUnitsOfMeasure}}" display-pack="true"
+                                                                 change-unit-of-measure="vm.changeUnitOfMeasure(product)"></isc-unit-of-measure-select-list>
+                            </div>
+                        </div>
+                        
+                    </div>
+                    <div class="item-name x:px-lg x:mb-lg">
+                        <a id="tst_productCarouseWidget_product_{{::product.id}}" ng-href="{{product.productDetailUrl}}" ng-bind="product.shortDescription"></a>
+                        <div class="item-num x:row x:wrap">
+                            
+                            <span class="item-num-my" ng-if="::(!!product.customerName)">
+                                <b>Customer Part #:</b> {{::product.customerName}}
+                            </span>
+                            <span class="item-num-sku"><b>Part #:</b> {{::product.erpNumber}}</span>
+                            
+                            <tsp-availability-message availability="product.availability"
+                                                      failed-to-get-real-time-inventory="vm.failedToGetRealTimeInventory"
+                                                      product-settings="vm.settings"
+                                                      product-id="product.id"
+                                                      unit-of-measure="product.unitOfMeasure"
+                                                      track-inventory="product.trackInventory"></tsp-availability-message>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="item-actions x:px-lg">
+                    <div class="qty-actions-block qty-cart-wrapper x:row x:no-wrap x:pa-none">
+                        <div class="product-qty x:mr-lg">
+                            <input type="text" ng-pattern="/^[0-9]*$/" maxlength="4" name="qty" 
+                                   ng-model="product.qtyOrdered" ng-init="product.qtyOrdered = product.minimumOrderQty || 1" 
+                                   ng-disabled="!product.canAddToCart"
+                                   class="qty numerictextbox tst_productCarouselCrossSell_qtyOrdered" 
+                                   aria-label="Quantity" />
+                        </div>
+                        <div class="product-add-to-cart x:row">
+                            <xng-add-to-cart ng-cloak
+                                             id="tst_productCarouselCrossSell_addToCart"
+                                             disabled-when="!product.canAddToCart || !product.qtyOrdered || product.qtyOrdered == 0 || vm.addingToCart"
+                                             add-to-cart-method="vm.addToCart(product)"
+                                             item="product">
+                            </xng-add-to-cart>
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+        </li>
+    </ul>
+</div>
+
+    
+    
+
+
+        <div class="widget-recently-purchased  bg-ui-03-with-opacity"
+     ng-controller="RecentlyPurchasedController as vm"
+     ng-show="vm.showOrders && vm.products.length > 0"
+     ng-cloak>
+    <h4 class="x:row x:px-md x:mb-sm">Recently Purchased</h4>
+    <ul class="x:row x:px-sm tsp-carousel products-carousel owl-nav-out"
+         xng-carousel="vm.products.length"
+         autoplay="false" nav="true"
+         dots="true"
+         slideBy="1"
+         rewind="true"
+         margin="0"
+         responsive="{0: 1, 768: 2, 1024: 3, 1400 :4}">
+        <li class=" x:column x:pa-sm" ng-repeat="product in vm.products track by $id(product)" ng-show="product.id">
+            <div class="tsp-product-item x:column x:justify-between">
+                <div class="top-section">
+                    <div class="item-thumb x:mb-lg">
+                        <a ng-href="{{product.productDetailUrl}}" aria-label="{{product.altText}}">
+                            <img xng-image lazy-src="{{product.smallImagePath}}" class="lazyload lazyload"  alt="{{product.altText}}" />
+                        </a>
+                        <div class="item-secondary-actions bg-ui-03 x:pa-lg x:row x:justify-between">
+                            <a href="javascript:void(0);" class="isc-addToWishlistPopup" ng-click="vm.openWishListPopup(product)" ng-if="product.canAddToWishlist">Add to Product List</a>
+                            <a href="javascript:void(0);" ng-if="vm.session.isAuthenticated && vm.session.properties.showAutoReorder === 'True'" ng-click="vm.autoReorder(product)">Auto-Reorder</a>
+                        </div>
+                    </div>
+                    <div class="item-price x:px-lg x:mb-sm">
+                        <div ng-if="!vm.failedToGetRealTimePrices">
+                            <isc-product-price product="product" id-key="{{'rp-widget_' + vm.products.indexOf(product)}}"></isc-product-price>
+                            <span class="um displayUnitOfMeasure" ng-if="vm.showUnitOfMeasureLabel(product)">
+                                <span class="um-sep">/</span>
+                                <span class="selected-uom">{{product.unitOfMeasureDescription || product.unitOfMeasureDisplay}}</span>
+                            </span>
+                            <br />
+                            <isc-product-price-saving product="product" currency-symbol="product.currencySymbol"></isc-product-price-saving>
+                            <div class="d-block" ng-show="product.canShowPrice && !product.quoteRequired">
+                                <isc-quantity-break-pricing product-id="product.id" break-prices="product.pricing.unitRegularBreakPrices" block="{{'_' + vm.products.indexOf(product)}}"></isc-quantity-break-pricing>
+                            </div>
+                        </div>
+                        <div ng-if="vm.failedToGetRealTimePrices">
+                            <div>Price Not Available</div>
+                        </div>
+                    </div>
+                    <div class="item-name x:px-lg x:mb-lg">
+                        <a id="tst_recentlyPurchasedWidget_product_{{::product.id}}" data-ellipsis ng-href="{{product.productDetailUrl}}" ng-bind="product.shortDescription"></a>
+                        <div class="item-num x:row x:wrap">
+                            <span class="item-num-my" ng-if="::(!!product.customerName)"><b>Customer Part #:</b> {{::product.customerName}}</span>
+                            <span class="item-num-sku"><b>Part #:</b> {{::product.erpNumber}}</span>
+                            <tsp-availability-message availability="product.availability"
+                                                      failed-to-get-real-time-inventory="vm.failedToGetRealTimeInventory"
+                                                      product-settings="vm.settings"
+                                                      product-id="product.id"
+                                                      unit-of-measure="product.unitOfMeasure"
+                                                      track-inventory="product.trackInventory">
+                            </tsp-availability-message>
+                        </div>
+                    </div>
+                </div>
+                <div class="item-actions x:px-lg">
+                    <div class="qty-actions-block qty-cart-wrapper x:row x:no-wrap x:pa-none">
+                        <div class="product-qty x:mr-lg">
+                            <input type="text" ng-pattern="/^[0-9]*$/" aria-label="Quantity" maxlength="4" id="tst_recentlyPurchasedWidget_product_{{::product.id}}_qty" name="qty" ng-model="product.qtyOrdered" class="qty numerictextbox" />
+                        </div>
+                        <div class="product-add-to-cart x:row">
+                            <xng-add-to-cart ng-cloak
+                                             id="tst_recentlyPurchasedWidget_product_{{::product.id}}_addToCart"
+                                             disabled-when="!product.canAddToCart || vm.addingToCart"
+                                             add-to-cart-method="vm.addToCart(product)"
+                                             item="product">
+                            </xng-add-to-cart>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </li>
+    </ul>
+</div>
+    
+    
+
+
+        <div class="" ng-controller="TspRecentlyViewedGridController as vm" ng-cloak>
+    <div class="tsp-recently-viewed-grid bg-ui-03-with-opacity" ng-if="::vm.products.length">
+        <h4 class="x:row x:px-md">Recently View Products</h4>
+        <ul class="x:row x:px-sm" ng-cloak>
+            <li class="xs:col-6 sm:col-3 x:col-2 product-container" ng-repeat="product in ::vm.products track by product.id">
+                <div class="item-thumb">
+                    <a ng-href="{{::product.productDetailUrl}}" aria-label="{{::product.altText}}">
+                        <img xng-image lazy-src="{{::product.mediumImagePath}}" class="lazyload lazyload"  alt="{{::product.altText}}" />
+                    </a>
+                </div>
+                <a href="{{::product.productDetailUrl}}" class="item-name">{{::product.shortDescription}}</a>
+            </li>
+        </ul>
+    </div>
+</div>
+    
+
+
+</div>
+</div>
+
+<script></script>
+
+<script>
+    function InitCmsShellPage() {
+        var shellModel = { CurrentContentItem: null };
+            
+                shellModel = {"CurrentContentItem":{"Title":"Product Detail","ContentKey":2783,"VariantKey":2406,"ActiveKey":2783,"IsRootVariant":false,"ContentItemId":"ff122e3e-dcd8-4b68-9e12-ad45013051c5","AllowPublish":true,"CanEdit":true,"ActiveExperimentId":null,"CompletedExperimentId":null,"ExperimentMetric":"","ExperimentStatus":"","ExperimentName":"","ExperimentStatusMessage":"","ExperimentOriginalContentKey":0,"ExperimentClickTrackingSelector":"","ExperimentVariants":[],"FuturePublish":null,"Rollback":null,"States":[{"LanguageId":"a26095ef-c714-e311-ba31-d43d7e4e88b2","Language":"US English","HasPersonaSpecificContent":false,"PersonaId":"d06988c0-9358-4dbb-aa3d-b7be5b6a7fd9","Persona":"Default","HasDeviceSpecificContent":false,"DeviceType":"Desktop","PublishOn":"4/17/2026 4:06:37 PM +00:00","FuturePublishOn":null,"Rollback":null,"IsUnpublished":false,"IsWaitingForApproval":false,"IsLinked":false},{"LanguageId":null,"Language":"","HasPersonaSpecificContent":false,"PersonaId":null,"Persona":"","HasDeviceSpecificContent":false,"DeviceType":null,"PublishOn":"4/17/2026 4:06:37 PM +00:00","FuturePublishOn":null,"Rollback":null,"IsUnpublished":false,"IsWaitingForApproval":false,"IsLinked":false}]}};
+            
+        insite.incontext.setup({
+            contentMode: "Viewing",
+            cmsShellLoadUrl: "/ContentAdmin?resetPerson=true#/frameUrl=/Catalog/liftingrigging/slings/532-411",
+            cmsShellLoadUrlWithoutPersona: "/ContentAdmin/#/frameUrl=/Catalog/liftingrigging/slings/532-411",
+            shellModel: shellModel
+        });
+    }
+        
+            window.InitCmsShellPage();
+        
+</script>    <script>
+        insite.hideHeader = false;
+        insite.hideFooter = false;
+    </script>

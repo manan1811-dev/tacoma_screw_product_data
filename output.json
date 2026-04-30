@@ -1,0 +1,77 @@
+[
+    {
+        "key": "product_name",
+        "value": "2\" x 4' Eye and Eye Polyester Sling — 2-Ply"
+    },
+    {
+        "key": "product_number",
+        "value": "532-411"
+    },
+    {
+        "key": "image_url",
+        "value": "https://res.cloudinary.com/tacoma-screw-products/image/upload/f_auto,t_product-medium/Images/532-411_prt.jpg"
+    },
+    {
+        "key": "description",
+        "value": [
+            "• Web sling made with a loop eye on each end that is at a right angle to the plane of the sling body",
+            "• Commonly referred to as a twisted eye sling",
+            "• Suitable for all hitches, but recommended particularly for choker hitch application",
+            "• Pro-Edge® slings feature structural edge reinforcement with twisted tire cord yarns for maximum resistance to wear and abrasion",
+            "• Everyday use in good to rugged lifting conditions"
+        ]
+    },
+    {
+        "key": "price",
+        "value": 13.99
+    },
+    {
+        "key": "stock",
+        "value": 84.0
+    },
+    {
+        "key": "item_specifications",
+        "value": [
+            {
+                "key": "Basket",
+                "value": "12800"
+            },
+            {
+                "key": "Choker",
+                "value": "5120"
+            },
+            {
+                "key": "Length",
+                "value": "4'"
+            },
+            {
+                "key": "Material",
+                "value": "Polyester"
+            },
+            {
+                "key": "Style",
+                "value": "Eye & Eye"
+            },
+            {
+                "key": "Type",
+                "value": "Sling"
+            },
+            {
+                "key": "Vertical",
+                "value": "6400"
+            },
+            {
+                "key": "Width",
+                "value": "2\""
+            }
+        ]
+    },
+    {
+        "key": "compliance",
+        "value": []
+    },
+    {
+        "key": "restrictions",
+        "value": []
+    }
+]
